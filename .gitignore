@@ -1,0 +1,26 @@
+# 本地工具缓存（体积很大，不提交）
+.m2/
+.npm-cache/
+.localappdata/
+node_modules/
+kaoyan-student/node_modules/
+kaoyan-student/dist/
+kaoyan-backend/target/
+
+# 开发数据库
+kaoyan-backend/kaoyan_dev.mv.db
+kaoyan-backend/kaoyan_dev.trace.db
+kaoyan-backend/*.mv.db
+kaoyan-backend/*.trace.db
+
+# IDE / 系统文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# 微信开发者工具个人本地配置（不上传）
+project.private.config.json
+kaoyan-backend/project.config.json

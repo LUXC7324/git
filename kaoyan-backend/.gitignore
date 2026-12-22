@@ -1,0 +1,8 @@
+target/
+*.log
+.idea/
+*.iml
+kaoyan_dev.mv.db
+kaoyan_dev.trace.db
+*.mv.db
+*.trace.db
