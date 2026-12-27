@@ -32,8 +32,49 @@
     </view>
 
     <view class="section-head">
+      <text class="section-title">个人与档案</text>
+      <text class="section-sub">先把基础信息完善好</text>
+    </view>
+
+    <view class="module-card">
+      <view class="module-item" @tap="goProfile">
+        <view class="module-avatar">
+          <image v-if="avatarUrl" class="avatar-img" :src="avatarUrl" mode="aspectFill" />
+          <text v-else>{{ initial }}</text>
+        </view>
+        <view class="module-body">
+          <text class="module-title">个人中心</text>
+          <text class="module-desc">头像、昵称与账号设置</text>
+        </view>
+        <text class="module-arrow">›</text>
+      </view>
+      <view class="module-divider"></view>
+      <view class="module-item" @tap="goArchive">
+        <view class="module-icon archive-icon">档</view>
+        <view class="module-body">
+          <text class="module-title">考研档案</text>
+          <text class="module-desc">
+            {{ archiveLoaded ? '档案完整度 ' + profileCompleteness + '%' : '管理本科背景、目标专业与学习基础' }}
+          </text>
+        </view>
+        <text class="module-arrow">›</text>
+      </view>
+      <view class="module-divider"></view>
+      <view class="module-item" @tap="goGoal">
+        <view class="module-icon goal-icon">标</view>
+        <view class="module-body">
+          <text class="module-title">择校目标</text>
+          <text class="module-desc">
+            {{ archiveLoaded ? (overview.currentGoal ? '已设置 · 目标完整度 ' + goalCompleteness + '%' : '还没有目标，去设置一个') : '设置目标院校与专业' }}
+          </text>
+        </view>
+        <text class="module-arrow">›</text>
+      </view>
+    </view>
+
+    <view class="section-head">
       <text class="section-title">我的功能</text>
-      <text class="section-sub">当前阶段：登录模块</text>
+      <text class="section-sub">当前阶段：个人中心与档案管理</text>
     </view>
 
     <view class="feature-list">
@@ -56,13 +97,24 @@
 
 <script>
 import { logout, me } from '@/api/auth'
+import { getArchive } from '@/api/archive'
+import { API_BASE_URL } from '@/config'
 import { clearSession, getStoredUser, getToken } from '@/utils/auth'
+import { initialOf } from '@/utils/format'
 
 export default {
   data() {
     return {
       user: {},
       online: false,
+      archiveLoaded: false,
+      overview: {
+        profile: {},
+        currentGoal: null,
+        goalHistory: [],
+        profileCompleteness: 0,
+        goalCompleteness: 0
+      },
       features: [
         {
           icon: '择',
@@ -104,6 +156,22 @@ export default {
         return '管理员'
       }
       return '学生'
+    },
+    avatarUrl() {
+      const avatar = this.user.avatar
+      if (!avatar) {
+        return ''
+      }
+      return avatar.startsWith('http') ? avatar : API_BASE_URL + avatar
+    },
+    initial() {
+      return initialOf(this.displayName)
+    },
+    profileCompleteness() {
+      return this.overview.profileCompleteness ?? 0
+    },
+    goalCompleteness() {
+      return this.overview.goalCompleteness ?? 0
     }
   },
   onShow() {
@@ -113,6 +181,7 @@ export default {
     }
     this.user = getStoredUser() || {}
     this.loadUser()
+    this.loadArchive()
   },
   methods: {
     async loadUser() {
@@ -124,6 +193,24 @@ export default {
       } catch (e) {
         this.online = false
       }
+    },
+    async loadArchive() {
+      try {
+        const data = await getArchive()
+        this.overview = data
+        this.archiveLoaded = true
+      } catch (e) {
+        this.archiveLoaded = false
+      }
+    },
+    goProfile() {
+      uni.navigateTo({ url: '/pages/profile/profile' })
+    },
+    goArchive() {
+      uni.navigateTo({ url: '/pages/archive/archive' })
+    },
+    goGoal() {
+      uni.navigateTo({ url: '/pages/goal/goal' })
     },
     handleLogout() {
       uni.showModal({
@@ -231,6 +318,94 @@ export default {
   margin-top: 10rpx;
   font-size: 24rpx;
   color: rgba(255, 255, 255, 0.78);
+}
+
+.module-card {
+  background: #ffffff;
+  border-radius: 30rpx;
+  padding: 8rpx 24rpx;
+  box-shadow: 0 20rpx 50rpx rgba(31, 45, 80, 0.06);
+}
+
+.module-item {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 0;
+}
+
+.module-divider {
+  height: 1rpx;
+  margin-left: 96rpx;
+  background: #f0f2f7;
+}
+
+.module-avatar {
+  width: 76rpx;
+  height: 76rpx;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2f5bea 0%, #6a8dff 100%);
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+}
+
+.module-icon {
+  width: 76rpx;
+  height: 76rpx;
+  flex-shrink: 0;
+  border-radius: 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.archive-icon {
+  background: #ecfbf5;
+  color: #1f9d75;
+}
+
+.goal-icon {
+  background: #eef3ff;
+  color: #2f5bea;
+}
+
+.module-body {
+  flex: 1;
+  margin-left: 20rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.module-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #172033;
+}
+
+.module-desc {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #8a94a8;
+  line-height: 1.5;
+}
+
+.module-arrow {
+  margin-left: 12rpx;
+  font-size: 40rpx;
+  line-height: 1;
+  color: #c3cad8;
 }
 
 .role-pill {

@@ -16,6 +16,9 @@ app:
     expiration-hours: 1
   auth:
     seed-admin: false
+  upload:
+    dir: ./target/test-uploads
+    max-bytes: 2097152
 
 logging:
   level:

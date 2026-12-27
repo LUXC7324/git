@@ -20,6 +20,27 @@
         "navigationBarTitleText": "注册",
         "navigationBarBackgroundColor": "#eaf0ff"
       }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人中心",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
+    },
+    {
+      "path": "pages/archive/archive",
+      "style": {
+        "navigationBarTitleText": "考研档案",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
+    },
+    {
+      "path": "pages/goal/goal",
+      "style": {
+        "navigationBarTitleText": "择校目标",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
     }
   ],
   "globalStyle": {

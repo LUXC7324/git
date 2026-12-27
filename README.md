@@ -1,13 +1,13 @@
 # 考研择校与备考辅助系统（学生端）
 
-本科毕业设计项目。当前阶段完成 **学生端登录模块**：账号注册、账号密码登录、JWT 登录态、自动登录、退出登录，以及登录后的单页首页。
+本科毕业设计项目。当前阶段完成 **学生端登录模块** 与 **个人中心与档案管理模块**：账号注册、账号密码登录、JWT 登录态、自动登录、退出登录；个人资料/头像/密码维护；考研档案与择校目标（保留历史版本）。
 
 - 正式载体：微信小程序（uni-app + Vue3 编译到 `mp-weixin`）
 - 联调/演示：H5（同一套 Vue3 代码）
 - 后端：Spring Boot 3 + MyBatis-Plus + Spring Security + JWT
 - 数据库：本地开发默认 MySQL；H2 仅用于自动化测试
 
-> 当前只实现“登录模块 + 登录后首页”。择校推荐、AI 学习计划、题库、课程信息、社区等模块将在后续迭代中实现。
+> 当前实现“登录/注册 + 首页 + 个人中心与档案管理”。择校推荐、AI 学习计划、题库、课程信息、社区等模块将在后续迭代中实现。
 
 ## 一、项目结构
 
@@ -18,6 +18,8 @@
 │  │  ├─ auth/                      登录、注册、JWT、过滤器
 │  │  ├─ config/                    Spring Security、种子账号
 │  │  ├─ common/                    统一返回、业务异常、全局异常处理
+│  │  ├─ profile/                   个人资料、修改密码、头像上传
+│  │  ├─ archive/                   考研档案、择校目标与历史版本
 │  │  └─ user/                      用户实体、Mapper、DTO
 │  ├─ src/main/resources/
 │  │  ├─ application.yml            公共配置（端口 8080、JWT 等）
@@ -31,9 +33,15 @@
 │  ├─ src/pages/login/login.vue     登录页
 │  ├─ src/pages/register/register.vue 注册页
 │  ├─ src/pages/index/index.vue     登录后首页
+│  ├─ src/pages/profile/profile.vue 个人中心（昵称、头像、密码）
+│  ├─ src/pages/archive/archive.vue 考研档案
+│  ├─ src/pages/goal/goal.vue       择校目标与历史版本
 │  ├─ src/api/auth.js               认证接口
+│  ├─ src/api/profile.js            个人中心接口
+│  ├─ src/api/archive.js            档案与目标接口
 │  ├─ src/utils/request.js          统一请求封装
 │  ├─ src/utils/auth.js             登录态存储
+│  ├─ src/utils/format.js           日期、时长、档案完整度格式化
 │  ├─ src/config.js                 后端地址
 │  ├─ src/pages.json                页面路由
 │  └─ package.json
@@ -53,6 +61,9 @@
 | 路由保护 | 未登录访问首页自动回到登录页 |
 | 首页 | 显示昵称、账号、角色、服务在线状态，以及后续功能占位 |
 | 退出登录 | 二次确认后清理本地登录态，返回登录页 |
+| 个人中心 | 修改昵称、头像（JPG/PNG/WEBP，≤2MB）、修改密码 |
+| 考研档案 | 本科背景、英语/数学基础、目标专业与地区、备考日期、学习时长、是否跨考；实时显示完整度 |
+| 择校目标 | 目标院校/专业/考试年份/分数/科目/每日时长；修改保留历史版本，展示当前版本和完整度 |
 
 ### 后端
 
@@ -60,6 +71,13 @@
 - `POST /api/auth/login`：登录，返回 JWT 和用户信息
 - `GET /api/auth/me`：获取当前登录用户（需要 Bearer token）
 - `POST /api/auth/logout`：退出（前端负责清理 token）
+- `GET /api/profile`：获取当前用户资料
+- `PUT /api/profile`：更新昵称
+- `PUT /api/profile/password`：校验原密码并修改密码
+- `POST /api/profile/avatar`：上传头像（multipart 字段名 `file`）
+- `GET /api/archive`：获取档案、当前目标、目标历史及两个完整度
+- `PUT /api/archive/profile`：保存考研档案
+- `PUT /api/archive/goal`：保存择校目标（内容变化时生成新版本）
 - 统一响应：`{ "code": 0, "message": "success", "data": ... }`
 - 错误响应：同样结构，`code` 等于 HTTP 状态码
 - 密码使用 BCrypt 加密；JWT 默认 168 小时过期
@@ -165,7 +183,7 @@ Invoke-RestMethod -Method Get -Uri 'http://localhost:8080/api/auth/me' `
 
 ## 六、验证记录
 
-- 后端 `AuthIntegrationTest`：3 个用例全部通过（注册 + 登录 + `/me`、错误密码与重复用户名、未登录 401）。
+- 后端 `AuthIntegrationTest`（3 个）与 `ProfileArchiveIntegrationTest`（3 个）共 6 个用例全部通过。
 - 后端打包并实际启动成功，H2 种子账号创建成功。
 - MySQL 9.3 已接入：创建 `kaoyan` 库，使用默认 `mysql` profile 启动成功，`sys_user` 表与演示账号自动创建，登录接口返回 JWT。
 - H5 浏览器端到端实测通过：
@@ -175,6 +193,7 @@ Invoke-RestMethod -Method Get -Uri 'http://localhost:8080/api/auth/me' `
   - 错误密码提示“用户名或密码错误”
   - 新用户退出后重新登录成功
 - `npm run build:h5` 与 `npm run build:mp-weixin` 构建通过。
+- 个人中心与档案模块 MySQL 联调通过：昵称/头像/密码修改、考研档案保存、择校目标保存与 v1/v2 历史版本均正常。
 - 微信开发者工具内的真机预览尚未执行，需本机安装开发者工具后导入验证。
 
 ## 七、常见问题

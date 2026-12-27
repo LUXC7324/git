@@ -68,12 +68,19 @@ public class AuthService {
     }
 
     public UserVO currentUser() {
+        return UserVO.from(currentUserEntity());
+    }
+
+    /**
+     * 返回当前登录用户实体，供个人中心、档案等业务模块复用。
+     */
+    public User currentUserEntity() {
         String username = currentUsername();
         User user = findByUsername(username);
         if (user == null || !Integer.valueOf(1).equals(user.getStatus())) {
             throw new BusinessException(HttpStatus.UNAUTHORIZED, "未登录或登录已过期");
         }
-        return UserVO.from(user);
+        return user;
     }
 
     public String currentUsername() {
