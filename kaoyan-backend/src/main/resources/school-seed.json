@@ -1,0 +1,999 @@
+{
+  "schools": [
+    {
+      "name": "北京邮电大学",
+      "code": "10013",
+      "province": "北京",
+      "city": "北京",
+      "tags": "211,双一流",
+      "schoolType": "理工类",
+      "website": "https://www.bupt.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "计算机学院（国家示范性软件学院）",
+          "majorCode": "081200",
+          "majorName": "计算机科学与技术",
+          "category": "工学",
+          "degreeType": "学硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "201英语（一）",
+            "301数学（一）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "8000 元/年",
+          "duration": "3 年",
+          "campus": "西土城校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 115,
+              "recommendedExemptCount": 60,
+              "reexamLine": 340,
+              "admissionMinScore": 350,
+              "admissionAvgScore": 372.3,
+              "applicationAdmitRatio": 10.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 118,
+              "recommendedExemptCount": 62,
+              "reexamLine": 345,
+              "admissionMinScore": 355,
+              "admissionAvgScore": 376.8,
+              "applicationAdmitRatio": 11.4,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 120,
+              "recommendedExemptCount": 65,
+              "reexamLine": 340,
+              "admissionMinScore": 351,
+              "admissionAvgScore": 372.1,
+              "applicationAdmitRatio": 10.2,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 124,
+              "recommendedExemptCount": null,
+              "reexamLine": 338,
+              "admissionMinScore": 348,
+              "admissionAvgScore": 370.5,
+              "applicationAdmitRatio": 9.6,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "2026 年推免人数暂未单独公布。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.bupt.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        },
+        {
+          "collegeName": "人工智能学院",
+          "majorCode": "085410",
+          "majorName": "人工智能",
+          "category": "工学",
+          "degreeType": "专硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "201英语（一）",
+            "301数学（一）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "12000 元/年",
+          "duration": "3 年",
+          "campus": "西土城校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 45,
+              "recommendedExemptCount": 18,
+              "reexamLine": 320,
+              "admissionMinScore": 335,
+              "admissionAvgScore": 353.6,
+              "applicationAdmitRatio": 7.2,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 48,
+              "recommendedExemptCount": 20,
+              "reexamLine": 325,
+              "admissionMinScore": 340,
+              "admissionAvgScore": 358.2,
+              "applicationAdmitRatio": 7.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 50,
+              "recommendedExemptCount": 22,
+              "reexamLine": 322,
+              "admissionMinScore": 336,
+              "admissionAvgScore": 355.1,
+              "applicationAdmitRatio": 7.5,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 55,
+              "recommendedExemptCount": 24,
+              "reexamLine": 320,
+              "admissionMinScore": 333,
+              "admissionAvgScore": 352.8,
+              "applicationAdmitRatio": 7.1,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.bupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.bupt.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    },
+    {
+      "name": "电子科技大学",
+      "code": "10614",
+      "province": "四川",
+      "city": "成都",
+      "tags": "985,211,双一流",
+      "schoolType": "理工类",
+      "website": "https://www.uestc.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "计算机科学与工程学院",
+          "majorCode": "081200",
+          "majorName": "计算机科学与技术",
+          "category": "工学",
+          "degreeType": "学硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "201英语（一）",
+            "301数学（一）",
+            "820计算机专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "8000 元/年",
+          "duration": "3 年",
+          "campus": "清水河校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 130,
+              "recommendedExemptCount": 72,
+              "reexamLine": 335,
+              "admissionMinScore": 350,
+              "admissionAvgScore": 372.4,
+              "applicationAdmitRatio": 9.2,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 135,
+              "recommendedExemptCount": 75,
+              "reexamLine": 340,
+              "admissionMinScore": 355,
+              "admissionAvgScore": 377.6,
+              "applicationAdmitRatio": 9.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 140,
+              "recommendedExemptCount": 78,
+              "reexamLine": 335,
+              "admissionMinScore": 348,
+              "admissionAvgScore": 370.2,
+              "applicationAdmitRatio": 8.9,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 145,
+              "recommendedExemptCount": 80,
+              "reexamLine": 332,
+              "admissionMinScore": 345,
+              "admissionAvgScore": 368.7,
+              "applicationAdmitRatio": 8.4,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.uestc.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        },
+        {
+          "collegeName": "计算机科学与工程学院",
+          "majorCode": "085404",
+          "majorName": "计算机技术",
+          "category": "工学",
+          "degreeType": "专硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "204英语（二）",
+            "302数学（二）",
+            "820计算机专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "12000 元/年",
+          "duration": "3 年",
+          "campus": "清水河校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 150,
+              "recommendedExemptCount": 65,
+              "reexamLine": 320,
+              "admissionMinScore": 340,
+              "admissionAvgScore": 360.5,
+              "applicationAdmitRatio": 6.6,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 155,
+              "recommendedExemptCount": 68,
+              "reexamLine": 325,
+              "admissionMinScore": 345,
+              "admissionAvgScore": 364.8,
+              "applicationAdmitRatio": 7.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 160,
+              "recommendedExemptCount": 72,
+              "reexamLine": 320,
+              "admissionMinScore": 341,
+              "admissionAvgScore": 360.2,
+              "applicationAdmitRatio": 6.5,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 165,
+              "recommendedExemptCount": 75,
+              "reexamLine": 315,
+              "admissionMinScore": 338,
+              "admissionAvgScore": 357.6,
+              "applicationAdmitRatio": 6.1,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.uestc.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.uestc.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    },
+    {
+      "name": "西安电子科技大学",
+      "code": "10701",
+      "province": "陕西",
+      "city": "西安",
+      "tags": "211,双一流",
+      "schoolType": "理工类",
+      "website": "https://www.xidian.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "计算机科学与技术学院",
+          "majorCode": "081200",
+          "majorName": "计算机科学与技术",
+          "category": "工学",
+          "degreeType": "学硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "201英语（一）",
+            "301数学（一）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "8000 元/年",
+          "duration": "3 年",
+          "campus": "长安校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 130,
+              "recommendedExemptCount": 58,
+              "reexamLine": 315,
+              "admissionMinScore": 335,
+              "admissionAvgScore": 354.8,
+              "applicationAdmitRatio": 8.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.xidian.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 135,
+              "recommendedExemptCount": 62,
+              "reexamLine": 320,
+              "admissionMinScore": 340,
+              "admissionAvgScore": 359.2,
+              "applicationAdmitRatio": 8.5,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.xidian.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 140,
+              "recommendedExemptCount": 66,
+              "reexamLine": 318,
+              "admissionMinScore": 338,
+              "admissionAvgScore": 356.4,
+              "applicationAdmitRatio": 8.1,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.xidian.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 145,
+              "recommendedExemptCount": 68,
+              "reexamLine": 315,
+              "admissionMinScore": 335,
+              "admissionAvgScore": 353.9,
+              "applicationAdmitRatio": 7.6,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.xidian.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.xidian.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    },
+    {
+      "name": "南京航空航天大学",
+      "code": "10287",
+      "province": "江苏",
+      "city": "南京",
+      "tags": "211,双一流",
+      "schoolType": "理工类",
+      "website": "https://www.nuaa.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "计算机科学与技术学院/人工智能学院",
+          "majorCode": "085404",
+          "majorName": "计算机技术",
+          "category": "工学",
+          "degreeType": "专硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "204英语（二）",
+            "302数学（二）",
+            "829计算机专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "12000 元/年",
+          "duration": "3 年",
+          "campus": "将军路校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 75,
+              "recommendedExemptCount": 30,
+              "reexamLine": 310,
+              "admissionMinScore": 330,
+              "admissionAvgScore": 349.1,
+              "applicationAdmitRatio": 6.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.nuaa.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 80,
+              "recommendedExemptCount": 33,
+              "reexamLine": 315,
+              "admissionMinScore": 335,
+              "admissionAvgScore": 352.4,
+              "applicationAdmitRatio": 6.4,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.nuaa.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 82,
+              "recommendedExemptCount": 35,
+              "reexamLine": 312,
+              "admissionMinScore": 331,
+              "admissionAvgScore": 349.8,
+              "applicationAdmitRatio": 6.1,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.nuaa.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 85,
+              "recommendedExemptCount": 36,
+              "reexamLine": 308,
+              "admissionMinScore": 328,
+              "admissionAvgScore": 347.2,
+              "applicationAdmitRatio": 5.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.nuaa.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.nuaa.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    },
+    {
+      "name": "杭州电子科技大学",
+      "code": "10336",
+      "province": "浙江",
+      "city": "杭州",
+      "tags": "普通本科",
+      "schoolType": "理工类",
+      "website": "https://www.hdu.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "计算机学院",
+          "majorCode": "081200",
+          "majorName": "计算机科学与技术",
+          "category": "工学",
+          "degreeType": "学硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "201英语（一）",
+            "301数学（一）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "8000 元/年",
+          "duration": "3 年",
+          "campus": "下沙校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 70,
+              "recommendedExemptCount": 20,
+              "reexamLine": 310,
+              "admissionMinScore": 330,
+              "admissionAvgScore": 348.6,
+              "applicationAdmitRatio": 7.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 72,
+              "recommendedExemptCount": 22,
+              "reexamLine": 315,
+              "admissionMinScore": 335,
+              "admissionAvgScore": 351.9,
+              "applicationAdmitRatio": 7.4,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 75,
+              "recommendedExemptCount": 24,
+              "reexamLine": 312,
+              "admissionMinScore": 332,
+              "admissionAvgScore": 349.5,
+              "applicationAdmitRatio": 7.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 78,
+              "recommendedExemptCount": 25,
+              "reexamLine": 310,
+              "admissionMinScore": 330,
+              "admissionAvgScore": 347.8,
+              "applicationAdmitRatio": 6.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.hdu.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        },
+        {
+          "collegeName": "计算机学院",
+          "majorCode": "085404",
+          "majorName": "计算机技术",
+          "category": "工学",
+          "degreeType": "专硕",
+          "studyMode": "非全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "204英语（二）",
+            "302数学（二）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "15000 元/年",
+          "duration": "3 年",
+          "campus": "下沙校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 35,
+              "recommendedExemptCount": 3,
+              "reexamLine": 273,
+              "admissionMinScore": 290,
+              "admissionAvgScore": 307.6,
+              "applicationAdmitRatio": 3.2,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 35,
+              "recommendedExemptCount": 4,
+              "reexamLine": 275,
+              "admissionMinScore": 292,
+              "admissionAvgScore": 309.4,
+              "applicationAdmitRatio": 3.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 32,
+              "recommendedExemptCount": 4,
+              "reexamLine": 270,
+              "admissionMinScore": 288,
+              "admissionAvgScore": 305.8,
+              "applicationAdmitRatio": 2.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 30,
+              "recommendedExemptCount": 4,
+              "reexamLine": 270,
+              "admissionMinScore": 286,
+              "admissionAvgScore": 304.1,
+              "applicationAdmitRatio": 2.6,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.hdu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.hdu.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    },
+    {
+      "name": "重庆邮电大学",
+      "code": "10617",
+      "province": "重庆",
+      "city": "重庆",
+      "tags": "普通本科",
+      "schoolType": "理工类",
+      "website": "https://www.cqupt.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "计算机科学与技术学院",
+          "majorCode": "085404",
+          "majorName": "计算机技术",
+          "category": "工学",
+          "degreeType": "专硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "204英语（二）",
+            "302数学（二）",
+            "802数据结构"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机操作系统（第四版）》汤小丹"
+          ],
+          "tuition": "10000 元/年",
+          "duration": "3 年",
+          "campus": "南岸校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 100,
+              "recommendedExemptCount": 20,
+              "reexamLine": 300,
+              "admissionMinScore": 322,
+              "admissionAvgScore": 338.2,
+              "applicationAdmitRatio": 5.6,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.cqupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 105,
+              "recommendedExemptCount": 22,
+              "reexamLine": 305,
+              "admissionMinScore": 326,
+              "admissionAvgScore": 341.5,
+              "applicationAdmitRatio": 5.9,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.cqupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 110,
+              "recommendedExemptCount": 25,
+              "reexamLine": 302,
+              "admissionMinScore": 323,
+              "admissionAvgScore": 339.6,
+              "applicationAdmitRatio": 5.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.cqupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 112,
+              "recommendedExemptCount": 26,
+              "reexamLine": 300,
+              "admissionMinScore": 320,
+              "admissionAvgScore": 337.4,
+              "applicationAdmitRatio": 5.5,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.cqupt.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.cqupt.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    },
+    {
+      "name": "深圳大学",
+      "code": "10590",
+      "province": "广东",
+      "city": "深圳",
+      "tags": "普通本科",
+      "schoolType": "综合类",
+      "website": "https://www.szu.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "计算机与软件学院",
+          "majorCode": "081200",
+          "majorName": "计算机科学与技术",
+          "category": "工学",
+          "degreeType": "学硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "201英语（一）",
+            "301数学（一）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "8000 元/年",
+          "duration": "3 年",
+          "campus": "粤海校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 65,
+              "recommendedExemptCount": 20,
+              "reexamLine": 310,
+              "admissionMinScore": 335,
+              "admissionAvgScore": 353.2,
+              "applicationAdmitRatio": 7.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.szu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 68,
+              "recommendedExemptCount": 22,
+              "reexamLine": 315,
+              "admissionMinScore": 340,
+              "admissionAvgScore": 357.4,
+              "applicationAdmitRatio": 7.5,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.szu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 70,
+              "recommendedExemptCount": 24,
+              "reexamLine": 312,
+              "admissionMinScore": 336,
+              "admissionAvgScore": 354.8,
+              "applicationAdmitRatio": 7.2,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.szu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 72,
+              "recommendedExemptCount": 25,
+              "reexamLine": 310,
+              "admissionMinScore": 333,
+              "admissionAvgScore": 352.6,
+              "applicationAdmitRatio": 6.9,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.szu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.szu.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    },
+    {
+      "name": "云南大学",
+      "code": "10673",
+      "province": "云南",
+      "city": "昆明",
+      "tags": "211,双一流",
+      "schoolType": "综合类",
+      "website": "https://www.ynu.edu.cn/",
+      "programs": [
+        {
+          "collegeName": "信息学院",
+          "majorCode": "081200",
+          "majorName": "计算机科学与技术",
+          "category": "工学",
+          "degreeType": "学硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "201英语（一）",
+            "301数学（一）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "8000 元/年",
+          "duration": "3 年",
+          "campus": "呈贡校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 60,
+              "recommendedExemptCount": 18,
+              "reexamLine": 280,
+              "admissionMinScore": 305,
+              "admissionAvgScore": 325.4,
+              "applicationAdmitRatio": 5.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 62,
+              "recommendedExemptCount": 20,
+              "reexamLine": 285,
+              "admissionMinScore": 310,
+              "admissionAvgScore": 329.8,
+              "applicationAdmitRatio": 5.4,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 65,
+              "recommendedExemptCount": 22,
+              "reexamLine": 282,
+              "admissionMinScore": 306,
+              "admissionAvgScore": 326.7,
+              "applicationAdmitRatio": 5.2,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 68,
+              "recommendedExemptCount": 23,
+              "reexamLine": 280,
+              "admissionMinScore": 303,
+              "admissionAvgScore": 324.9,
+              "applicationAdmitRatio": 4.9,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.ynu.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        },
+        {
+          "collegeName": "信息学院",
+          "majorCode": "085404",
+          "majorName": "计算机技术",
+          "category": "工学",
+          "degreeType": "专硕",
+          "studyMode": "全日制",
+          "examSubjects": [
+            "101思想政治理论",
+            "204英语（二）",
+            "302数学（二）",
+            "408计算机学科专业基础"
+          ],
+          "referenceBooks": [
+            "《数据结构（C语言版）》严蔚敏、吴伟民",
+            "《计算机组成原理（第3版）》唐朔飞",
+            "《计算机操作系统（第四版）》汤小丹",
+            "《计算机网络（第8版）》谢希仁"
+          ],
+          "tuition": "10000 元/年",
+          "duration": "3 年",
+          "campus": "呈贡校区",
+          "stats": [
+            {
+              "statYear": 2023,
+              "enrollmentCount": 70,
+              "recommendedExemptCount": 20,
+              "reexamLine": 275,
+              "admissionMinScore": 300,
+              "admissionAvgScore": 321.5,
+              "applicationAdmitRatio": 4.6,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2024,
+              "enrollmentCount": 75,
+              "recommendedExemptCount": 22,
+              "reexamLine": 280,
+              "admissionMinScore": 304,
+              "admissionAvgScore": 325.1,
+              "applicationAdmitRatio": 5.0,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2025,
+              "enrollmentCount": 78,
+              "recommendedExemptCount": 24,
+              "reexamLine": 278,
+              "admissionMinScore": 301,
+              "admissionAvgScore": 322.6,
+              "applicationAdmitRatio": 4.8,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "演示数据，非官方；统计口径仅用于功能展示。"
+            },
+            {
+              "statYear": 2026,
+              "enrollmentCount": 80,
+              "recommendedExemptCount": 25,
+              "reexamLine": 275,
+              "admissionMinScore": 298,
+              "admissionAvgScore": 320.4,
+              "applicationAdmitRatio": null,
+              "sourceName": "项目演示数据（非官方）",
+              "sourceUrl": "https://www.ynu.edu.cn/",
+              "note": "2026 年报录比暂未公布。"
+            }
+          ],
+          "sourceName": "项目演示数据（非官方）",
+          "sourceUrl": "https://www.ynu.edu.cn/",
+          "dataNote": "毕业设计演示数据，非官方招生信息；报考请以院校研究生院公布为准。"
+        }
+      ]
+    }
+  ]
+}

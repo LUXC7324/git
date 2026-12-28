@@ -26,6 +26,8 @@ app:
     expiration-hours: 168
   auth:
     seed-admin: true
+  data:
+    seed-schools: true
   upload:
     dir: ./uploads
     max-bytes: 2097152

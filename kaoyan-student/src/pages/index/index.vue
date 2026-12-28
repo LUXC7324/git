@@ -73,8 +73,54 @@
     </view>
 
     <view class="section-head">
+      <text class="section-title">院校与专业</text>
+      <text class="section-sub">当前阶段：数据服务</text>
+    </view>
+
+    <view class="school-hero" @tap="goSchools">
+      <view class="school-hero-head">
+        <view class="school-mark">校</view>
+        <view class="school-hero-text">
+          <text class="school-hero-title">院校与专业库</text>
+          <text class="school-hero-desc">按地区、层次、学科和考试科目查找</text>
+        </view>
+        <text class="school-hero-arrow">›</text>
+      </view>
+      <view class="school-hero-stats">
+        <view class="school-hero-stat">
+          <text class="school-hero-num">{{ schoolLoaded ? programOverview.schoolCount : '—' }}</text>
+          <text class="school-hero-label">所院校</text>
+        </view>
+        <view class="school-hero-stat">
+          <text class="school-hero-num">{{ schoolLoaded ? programOverview.programCount : '—' }}</text>
+          <text class="school-hero-label">个专业</text>
+        </view>
+        <text class="school-hero-tip">数据来源与年份可查</text>
+      </view>
+    </view>
+
+    <view class="quick-row">
+      <view class="quick-card" @tap="goFavorites">
+        <view class="quick-icon fav-icon">藏</view>
+        <text class="quick-title">我的收藏</text>
+        <text class="quick-desc">收藏的专业</text>
+      </view>
+      <view class="quick-card" @tap="goCompare">
+        <view class="quick-icon cmp-icon">比</view>
+        <text class="quick-title">院校对比</text>
+        <text class="quick-desc">{{ compareCount ? '已选 ' + compareCount + ' 个' : '选 2–4 个专业' }}</text>
+      </view>
+      <view class="quick-card" @tap="goNotifications">
+        <view class="quick-icon notice-icon">铃</view>
+        <text class="quick-title">更新提醒</text>
+        <text class="quick-desc">{{ unreadCount ? unreadCount + ' 条未读' : '暂无未读' }}</text>
+        <text v-if="unreadCount" class="quick-badge">{{ unreadCount > 99 ? '99+' : unreadCount }}</text>
+      </view>
+    </view>
+
+    <view class="section-head">
       <text class="section-title">我的功能</text>
-      <text class="section-sub">当前阶段：个人中心与档案管理</text>
+      <text class="section-sub">后续功能，逐步开放</text>
     </view>
 
     <view class="feature-list">
@@ -98,8 +144,10 @@
 <script>
 import { logout, me } from '@/api/auth'
 import { getArchive } from '@/api/archive'
+import { getProgramFilters, getUnreadCount } from '@/api/school'
 import { API_BASE_URL } from '@/config'
 import { clearSession, getStoredUser, getToken } from '@/utils/auth'
+import { getCompareIds } from '@/utils/compare'
 import { initialOf } from '@/utils/format'
 
 export default {
@@ -108,6 +156,13 @@ export default {
       user: {},
       online: false,
       archiveLoaded: false,
+      schoolLoaded: false,
+      programOverview: {
+        schoolCount: 0,
+        programCount: 0
+      },
+      unreadCount: 0,
+      compareCount: 0,
       overview: {
         profile: {},
         currentGoal: null,
@@ -182,6 +237,7 @@ export default {
     this.user = getStoredUser() || {}
     this.loadUser()
     this.loadArchive()
+    this.loadSchoolSummary()
   },
   methods: {
     async loadUser() {
@@ -203,6 +259,20 @@ export default {
         this.archiveLoaded = false
       }
     },
+    async loadSchoolSummary() {
+      this.compareCount = getCompareIds().length
+      try {
+        const [filters, unread] = await Promise.all([getProgramFilters(), getUnreadCount()])
+        this.programOverview = {
+          schoolCount: (filters && filters.schoolCount) || 0,
+          programCount: (filters && filters.programCount) || 0
+        }
+        this.unreadCount = (unread && unread.count) || 0
+        this.schoolLoaded = true
+      } catch (e) {
+        this.schoolLoaded = false
+      }
+    },
     goProfile() {
       uni.navigateTo({ url: '/pages/profile/profile' })
     },
@@ -211,6 +281,22 @@ export default {
     },
     goGoal() {
       uni.navigateTo({ url: '/pages/goal/goal' })
+    },
+    goSchools() {
+      uni.navigateTo({ url: '/pages/schools/schools' })
+    },
+    goFavorites() {
+      uni.navigateTo({ url: '/pages/favorites/favorites' })
+    },
+    goCompare() {
+      if (this.compareCount < 2) {
+        uni.showToast({ title: '请先在院校库选择至少 2 个专业', icon: 'none' })
+        return
+      }
+      uni.navigateTo({ url: `/pages/compare/compare?ids=${getCompareIds().join(',')}` })
+    },
+    goNotifications() {
+      uni.navigateTo({ url: '/pages/notifications/notifications' })
     },
     handleLogout() {
       uni.showModal({
@@ -536,6 +622,171 @@ export default {
   text-align: center;
   font-size: 22rpx;
   color: #b0b8c8;
+}
+
+.school-hero {
+  padding: 28rpx;
+  border-radius: 32rpx;
+  background: linear-gradient(135deg, #ffffff 0%, #eef3ff 100%);
+  border: 1rpx solid #dfe8ff;
+  box-shadow: 0 18rpx 44rpx rgba(47, 91, 234, 0.08);
+}
+
+.school-hero-head {
+  display: flex;
+  align-items: center;
+}
+
+.school-mark {
+  width: 82rpx;
+  height: 82rpx;
+  flex-shrink: 0;
+  border-radius: 24rpx;
+  background: linear-gradient(135deg, #2f5bea, #6a8dff);
+  color: #ffffff;
+  font-size: 34rpx;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.school-hero-text {
+  flex: 1;
+  margin-left: 18rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.school-hero-title {
+  font-size: 31rpx;
+  font-weight: 700;
+  color: #172033;
+}
+
+.school-hero-desc {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #7c879b;
+  line-height: 1.5;
+}
+
+.school-hero-arrow {
+  margin-left: 10rpx;
+  font-size: 42rpx;
+  color: #a7b5d3;
+  line-height: 1;
+}
+
+.school-hero-stats {
+  display: flex;
+  align-items: flex-end;
+  margin-top: 22rpx;
+  padding-top: 20rpx;
+  border-top: 1rpx solid #dfe8ff;
+}
+
+.school-hero-stat {
+  display: flex;
+  flex-direction: column;
+  margin-right: 42rpx;
+}
+
+.school-hero-num {
+  font-size: 38rpx;
+  font-weight: 700;
+  color: #2f5bea;
+  line-height: 1.1;
+}
+
+.school-hero-label {
+  margin-top: 4rpx;
+  font-size: 21rpx;
+  color: #7c879b;
+}
+
+.school-hero-tip {
+  flex: 1;
+  text-align: right;
+  font-size: 20rpx;
+  color: #8a94a8;
+  padding-bottom: 4rpx;
+}
+
+.quick-row {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 16rpx;
+}
+
+.quick-card {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22rpx 10rpx;
+  border-radius: 26rpx;
+  background: #ffffff;
+  box-shadow: 0 16rpx 40rpx rgba(31, 45, 80, 0.05);
+}
+
+.quick-icon {
+  width: 58rpx;
+  height: 58rpx;
+  border-radius: 18rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+
+.fav-icon {
+  background: #fff6e8;
+  color: #d88a1f;
+}
+
+.cmp-icon {
+  background: #ecfbf5;
+  color: #1f9d75;
+}
+
+.notice-icon {
+  background: #eef3ff;
+  color: #2f5bea;
+}
+
+.quick-title {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #24314d;
+}
+
+.quick-desc {
+  margin-top: 4rpx;
+  font-size: 19rpx;
+  color: #8a94a8;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.quick-badge {
+  position: absolute;
+  top: 14rpx;
+  right: 18rpx;
+  min-width: 30rpx;
+  height: 30rpx;
+  line-height: 30rpx;
+  padding: 0 8rpx;
+  box-sizing: border-box;
+  border-radius: 999rpx;
+  background: #ef5b5b;
+  color: #ffffff;
+  font-size: 18rpx;
+  text-align: center;
 }
 
 /* #ifdef H5 */

@@ -41,6 +41,41 @@
         "navigationBarTitleText": "择校目标",
         "navigationBarBackgroundColor": "#f4f6fb"
       }
+    },
+    {
+      "path": "pages/schools/schools",
+      "style": {
+        "navigationBarTitleText": "院校与专业库",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
+    },
+    {
+      "path": "pages/schools/detail",
+      "style": {
+        "navigationBarTitleText": "专业详情",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
+    },
+    {
+      "path": "pages/compare/compare",
+      "style": {
+        "navigationBarTitleText": "院校专业对比",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
+    },
+    {
+      "path": "pages/favorites/favorites",
+      "style": {
+        "navigationBarTitleText": "我的收藏",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
+    },
+    {
+      "path": "pages/notifications/notifications",
+      "style": {
+        "navigationBarTitleText": "更新提醒",
+        "navigationBarBackgroundColor": "#f4f6fb"
+      }
     }
   ],
   "globalStyle": {
